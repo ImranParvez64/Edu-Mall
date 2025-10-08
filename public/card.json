@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "level": "All Levels",
+        "title": "Successful Negotiation: Master Your Negotiating Skills",
+        "author": "parra",
+        "price": 39.00,
+        "rating": 4.5,
+        "reviews": 2,
+        "tag": null,
+        "category": "Business",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-chef-bestseller-01-480x304.jpg"
+    },
+    {
+        "id": 2,
+        "level": "Intermediate",
+        "title": "The Complete Graphic Design Theory for Beginners Course",
+        "author": "Donald Logan",
+        "price": 45.00,
+        "rating": null,
+        "reviews": null,
+        "tag": "FEATURED",
+        "category": "Art & Design",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-chef-bestseller-02-480x304.jpg"
+    },
+    {
+        "id": 3,
+        "level": "Intermediate",
+        "title": "User Experience Design Fundamentals",
+        "author": "Owen Christ",
+        "price": 42.00,
+        "rating": null,
+        "reviews": null,
+        "tag": null,
+        "category": "Art & Design",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-chef-bestseller-03-480x304.jpg"
+    },
+    {
+        "id": 4,
+        "level": "Beginner",
+        "title": "Graphic Design Bootcamp: Photoshop, Illustrator, InDesign",
+        "author": "Nahla Jones",
+        "price": 29.00,
+        "rating": null,
+        "reviews": null,
+        "tag": "FEATURED",
+        "category": "Art & Design",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-chef-bestseller-04-480x304.jpg"
+    },
+    {
+        "id": 5,
+        "level": "Intermediate",
+        "title": "Ultimate Photoshop Training: From Beginner to Pro",
+        "author": "Owen Christ",
+        "price": 0,
+        "rating": null,
+        "reviews": null,
+        "tag": "FREE",
+        "category": "Art & Design",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-course-chef-01-480x304.jpg "
+    },
+    {
+        "id": 6,
+        "level": "Advanced",
+        "title": "Digital Marketing Masterclass: Learn SEO, Social Media & More",
+        "author": "Sarah Miller",
+        "price": 59.00,
+        "rating": 4.7,
+        "reviews": 150,
+        "tag": null,
+        "category": "Marketing",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-course-chef-04-480x304.jpg"
+    },
+    {
+        "id": 7,
+        "level": "All Levels",
+        "title": "Web Design for Beginners: Real World Coding in HTML & CSS",
+        "author": "James Brown",
+        "price": 35.00,
+        "rating": 4.2,
+        "reviews": 80,
+        "tag": "FEATURED",
+        "category": "Development",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-chef-bestseller-03-480x304.jpg"
+    },
+    {
+        "id": 8,
+        "level": "Beginner",
+        "title": "Photography Masterclass: A Complete Guide to Photography",
+        "author": "Emma Wilson",
+        "price": 0,
+        "rating": 4.6,
+        "reviews": 230,
+        "tag": "FREE",
+        "category": "Art & Design",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-chef-bestseller-01-480x304.jpg"
+    },
+    {
+        "id": 9,
+        "level": "Intermediate",
+        "title": "Illustrator CC 2022 MasterClass",
+        "author": "Markus Green",
+        "price": 27.00,
+        "rating": 4.4,
+        "reviews": 67,
+        "tag": null,
+        "category": "Art & Design",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-chef-bestseller-02-480x304.jpg"
+    },
+    {
+        "id": 10,
+        "level": "All Levels",
+        "title": "Become a Product Manager | Learn the Skills & Get the Job",
+        "author": "Laura White",
+        "price": 49.99,
+        "rating": 4.8,
+        "reviews": 180,
+        "tag": "FEATURED",
+        "category": "Business",
+        "img": "https://edumall.thememove.com/main/wp-content/uploads/sites/2/2023/10/img-chef-bestseller-03-480x304.jpg"
+    }
+]

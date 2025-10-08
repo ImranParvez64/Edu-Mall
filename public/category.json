@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "All",
+        "value": "all"
+    },
+    {
+        "id": 2,
+        "name": "Trending",
+        "value": "trending"
+    },
+    {
+        "id": 3,
+        "name": "Popularity",
+        "value": "popularity"
+    },
+    {
+        "id": 4,
+        "name": "Featured",
+        "value": "featured"
+    },
+    {
+        "id": 5,
+        "name": "Art & Design",
+        "value": "art-design"
+    },
+    {
+        "id": 6,
+        "name": "Business",
+        "value": "business"
+    },
+    {
+        "id": 7,
+        "name": "Development",
+        "value": "development"
+    },
+    {
+        "id": 8,
+        "name": "Marketing",
+        "value": "marketing"
+    }
+]
